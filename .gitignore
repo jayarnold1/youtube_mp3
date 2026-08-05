@@ -1,0 +1,5 @@
+downloads/
+*.mp3
+*.part
+__pycache__
+*.pyc
